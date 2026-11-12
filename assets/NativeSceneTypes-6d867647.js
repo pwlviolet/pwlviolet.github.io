@@ -1,0 +1,1 @@
+function e(s,n){const o=s.getContext("2d",n);if(!o)throw new Error("Canvas 2D is unavailable");return o}function t(s){Array.isArray(s)?s.forEach(n=>n.dispose()):s==null||s.dispose()}export{e as c,t as d};
